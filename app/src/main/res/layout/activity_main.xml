@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:textAlignment="center"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/textView2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#0C0C87"
+        android:text="Access Assist"
+        android:textAlignment="center"
+        android:textColor="#FAF5F5"
+        android:textSize="34sp"
+        android:textStyle="bold" />
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        app:cardBackgroundColor="#0B0B0B"
+        app:cardCornerRadius="24dp"
+        app:cardElevation="12dp"
+        app:cardUseCompatPadding="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <Button
+                android:id="@+id/btntts"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Text to Speech"
+                android:textSize="16sp" />
+
+            <Button
+                android:id="@+id/btnstt"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Speech to Text"
+                android:textSize="16sp" />
+
+            <Button
+                android:id="@+id/btnsrassist"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Smart Reading Assistant"
+                android:textSize="16sp" />
+
+            <Button
+                android:id="@+id/btnObjd"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Object Detection"
+                android:textSize="16sp" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+</LinearLayout>

@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".TexttoSpeech">
+
+
+    <TextView
+        android:id="@+id/txtheader"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_gravity="center"
+        android:layout_weight=".2"
+        android:autofillHints=""
+        android:background="#061B90"
+        android:gravity="center"
+        android:importantForAutofill="no"
+        android:padding="3dp"
+        android:text="Text to Speech"
+        android:textColor="#FDFAF9"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        tools:ignore="HardcodedText" />
+
+    <EditText
+        android:id="@+id/edtTexttoSpeak"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.8"
+        android:background="#fff"
+        android:gravity="top|left"
+        android:importantForAutofill="no"
+        android:padding="5dp"
+        android:text="Hi there!!!"
+        android:textColor="#2c3e50"
+        tools:ignore="HardcodedText,LabelFor,RtlHardcoded,TextFields,VisualLintTextFieldSize" />
+
+    <Button
+        android:id="@+id/btnspeakout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_weight="0.1"
+        android:text="Speak Out"
+        android:textSize="24sp"
+        tools:ignore="HardcodedText" />
+
+</LinearLayout>
+
